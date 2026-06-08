@@ -1,0 +1,8 @@
+2024-01-15 10:03:22 ERROR Database timeout
+2024-01-15 10:04:01 INFO Server started successfully
+{"timestamp": "2024-01-15 10:15:00", "level": "ERROR", "message": "Database timeout"}
+2024-01-15 10:45:12 WARNING Disk space above 85%
+{"timestamp": "2024-01-15 11:12:04", "level": "INFO", "message": "User login success"}
+2024-01-15 11:30:22 ERROR Auth failed
+{"timestamp": "2024-01-15 11:45:00", "level": "ERROR", "message": "Database timeout"}
+2024-01-15 12:15:34 WARNING High latency detected

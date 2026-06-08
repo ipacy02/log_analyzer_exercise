@@ -1,0 +1,6 @@
+metric,value
+total_logs,8
+errors,4
+warnings,2
+info,2
+most_common_error,Database timeout
