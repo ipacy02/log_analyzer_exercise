@@ -29,6 +29,7 @@ def parse_log_line(line):
             }
 
     return None
+#check if it is in time range
 
 
 def is_within_time_range(log_time_str, from_str, to_str):
@@ -53,7 +54,7 @@ def is_within_time_range(log_time_str, from_str, to_str):
     except (ValueError, TypeError):
         return True
 
-
+#this is the main class
 def main():
 
     parser = argparse.ArgumentParser(description="Log Analyze CLI")
